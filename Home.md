@@ -1,4 +1,4 @@
-Welcome to the .emacs.d wiki!
+I felt that someone can find my configuration notes useful, so i decided to publish them here.
 
 # Marking
 * `M-h` mark-paragraph
@@ -8,4 +8,6 @@ Welcome to the .emacs.d wiki!
 * `C-x h` entire buffer
 
 # Other .emacs.d configurations
-[magnars .emacs.d](https://github.com/magnars/.emacs.d)
+* [magnars .emacs.d](https://github.com/magnars/.emacs.d)
+* [haskell config](https://github.com/chrisdone/emacs-haskell-config)
+  Turns emacs into Haskell IDE.
