@@ -1,6 +1,10 @@
 I felt that someone can find my configuration notes useful, so i decided to publish them here.
 
-# Marking
+# Basic key bindings summary
+
+The keys listed here are essential, to find out more you should consult Emacs online documentation. 
+
+## Marking
 * `M-h` mark-paragraph
 * `C-M-h` defun
 * `M-@` word
