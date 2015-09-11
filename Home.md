@@ -6,3 +6,6 @@ Welcome to the .emacs.d wiki!
 * `M-@` word
 * `C-M-@` or `C-M-SPC` sexp
 * `C-x h` entire buffer
+
+# Other .emacs.d configurations
+[magnars .emacs.d](https://github.com/magnars/.emacs.d)
