@@ -10,4 +10,5 @@ I felt that someone can find my configuration notes useful, so i decided to publ
 # Other .emacs.d configurations
 * [magnars .emacs.d](https://github.com/magnars/.emacs.d)
 * [haskell config](https://github.com/chrisdone/emacs-haskell-config)
+
   Turns emacs into Haskell IDE.
