@@ -4,7 +4,7 @@ I felt that someone can find my configuration notes useful, so i decided to publ
 Perhaps the best thing about emacs is it's documentation. Start exploring it with `C-h C-h`. The first thing to know about emacs is how to use it's self-describing system.
 
 ## Additional resources
-Despite Emacs documentation is exhaustive, you may need external resources to enlighten yourself. I found [Mastering Emacs](https://www.masteringemacs.org/) very helpful at preparing myself for the big journey into `C-h i` world.
+Despite Emacs documentation is exhaustive, you may need external resources to enlighten yourself. I found [Mastering Emacs](https://www.masteringemacs.org/) very helpful at preparing myself for the long journey into `C-h i` world.
 
 # Basic key bindings summary
 First of all you should consider rebinding your `CAPS LOCK` to `CTRL` key. Otherwise using emacs may cause strong fingers pain.
