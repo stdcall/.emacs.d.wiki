@@ -8,7 +8,7 @@ Emacs is a secret weapon of many great programmers around the world. Well, it's 
 Perhaps the best thing about Emacs is it's documentation system. Start exploring it with `C-h C-h`. The first thing to get used to is self-describing commands and keys. For example, try `C-x C-h` to describe all key bindings that start with `C-x`. 
 
 ## Additional resources
-Despite Emacs documentation is exhaustive, you may want to visit external resources to enlighten yourself. I found [Mastering Emacs](https://www.masteringemacs.org/) very helpful at preparing myself for the later journey into `C-h i` world. By extracting essential knowledge, this book organises your first Emacs tour in a meaningful way. Also, it mentions some useful modes and third-party packages, even existence of which is sometimes hard to be find out. 
+Despite Emacs documentation is exhaustive, you may want to visit external resources to enlighten yourself. I found [Mastering Emacs](https://www.masteringemacs.org/) very helpful at preparing myself for the later journey into `C-h i` world. By extracting essential knowledge, this book organises your first Emacs tour in an easy to follow way. And it mentions some useful modes and third-party packages, even existence of which is sometimes hard to be find out.
 
 # Key bindings summary
 First of all you should consider rebinding your `CAPS LOCK` to `CTRL` key. Otherwise using emacs may cause strong fingers pain.
