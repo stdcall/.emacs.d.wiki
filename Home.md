@@ -21,3 +21,9 @@ Many definitions rely on your current major-mode, so paragraph in markdown-mode 
 * [haskell config](https://github.com/chrisdone/emacs-haskell-config)
 
   Turns emacs into Haskell IDE.
+
+# Using help
+Perhaps the best thing about emacs is it's documentation. Start exploring it with `C-h C-h`. The first thing to know about emacs is how to use it's self-describing system.
+
+## Additional resources
+Despite Emacs documentation is exhaustive, you may need external resources to enlighten yourself. I found [Mastering Emacs](https://www.masteringemacs.org/) very helpful at preparing myself for the big journey into `C-h i` world.
