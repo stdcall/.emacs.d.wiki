@@ -1,7 +1,7 @@
 Once, in the middle of the night, while preparing myself for the number theory class, I suddenly felt myself like i badly need to share some thoughts with the world, so here we are.
 
 # Motivation
-Emacs is a secret weapon of many great programmers in the world. Well, it's not that much secret actually, but i'm lazy to commit list of people who actually uses it, so let's pretend it's a secret. That's my 50 cents on propaganda. The art and science of Emacs is a well studied subject, but sometimes you don't have much time to dive deep into it. The purpose of this notes is to give you just enough of what I think you need to start using The Editor. Myriad of sources exist to help you explore more in depth.
+Emacs is a secret weapon of many great programmers around the world. Well, it's not much secret actually, but i'm lazy to commit list of people who actually uses it, so let's pretend it's a secret. Let's stop with propaganda for now. The art and science of Emacs is a well studied subject, but sometimes you don't have much time to dive deep into it. The purpose of this notes is to give you just enough of what I think you need to start using this editor. Myriad of sources exist to help you explore more in depth.
 
 # Getting help
 
