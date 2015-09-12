@@ -1,6 +1,6 @@
 I felt that someone can find my configuration notes useful, so i decided to publish them here.
 
-# Using help
+# Getting help
 Perhaps the best thing about emacs is it's documentation. Start exploring it with `C-h C-h`. The first thing to know about emacs is how to use it's self-describing system.
 
 ## Additional resources
