@@ -6,7 +6,7 @@ Perhaps the best thing about emacs is it's documentation. Start exploring it wit
 ## Additional resources
 Despite Emacs documentation is exhaustive, you may need external resources to enlighten yourself. I found [Mastering Emacs](https://www.masteringemacs.org/) very helpful at preparing myself for the long journey into `C-h i` world. By extracting essential knowledge, the book organises your first Emacs tour in a meaningful way. Also, it mentions some useful modes and third-party packages, existence of which is sometimes hard to find out by itself. 
 
-# Basic key bindings summary
+# Key bindings summary
 First of all you should consider rebinding your `CAPS LOCK` to `CTRL` key. Otherwise using emacs may cause strong fingers pain.
 
 The keys listed here are essential, to find out more you should consult Emacs online documentation. 
