@@ -12,7 +12,7 @@ Many definitions rely on your current major-mode, so paragraph in markdown-mode 
 * `C-x h` entire buffer
 
 # Other .emacs.d configurations
-* [magnars .emacs.d](https://github.com/magnars/.emacs.d)
+* [magnars .emacs.d](https://github.com/magnars/.emacs.d) This was my first inspiration.
 * [haskell config](https://github.com/chrisdone/emacs-haskell-config)
 
   Turns emacs into Haskell IDE.
