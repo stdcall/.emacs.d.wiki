@@ -1,10 +1,14 @@
-Once, in the middle of the night, I suddenly felt myself like someone can find this notes useful, so here we are.
+Once, in the middle of the night, while preparing my for the number theory class, I suddenly felt myself like i badly need to share some thoughts with the world, so here we are.
+
+# Motivation
+Emacs is a secret weapon of many great programmers in the world. Well, it's not that much secret actually, but i'm lazy to commit list of people who actually uses it, so let's pretend it's a secret. That's my 50 cents on propaganda. The art and science of Emacs is a well studied subject, but sometimes you don't have much time to dive deep into it. The purpose of this notes is to give you just enough of what I think you need to start using The Editor. Myriad of sources exist to help you explore more in depth.
 
 # Getting help
-Perhaps the best thing about emacs is it's documentation. Start exploring it with `C-h C-h`. The first thing to know about emacs is how to use it's self-describing system.
+
+Perhaps the best thing about Emacs is it's documentation system. Start exploring it with `C-h C-h`. The first thing to get used to is self-describing commands and keys. For example, try `C-x C-h` to describe all key bindings that start with `C-x`. 
 
 ## Additional resources
-Despite Emacs documentation is exhaustive, you may need external resources to enlighten yourself. I found [Mastering Emacs](https://www.masteringemacs.org/) very helpful at preparing myself for the long journey into `C-h i` world. By extracting essential knowledge, the book organises your first Emacs tour in a meaningful way. Also, it mentions some useful modes and third-party packages, existence of which is sometimes hard to find out by itself. 
+Despite Emacs documentation is exhaustive, you may want to visit external resources to enlighten yourself. I found [Mastering Emacs](https://www.masteringemacs.org/) very helpful at preparing myself for the later journey into `C-h i` world. By extracting essential knowledge, this book organises your first Emacs tour in a meaningful way. Also, it mentions some useful modes and third-party packages, even existence of which is sometimes hard to be find out. 
 
 # Key bindings summary
 First of all you should consider rebinding your `CAPS LOCK` to `CTRL` key. Otherwise using emacs may cause strong fingers pain.
